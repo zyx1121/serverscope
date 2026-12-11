@@ -88,4 +88,4 @@ Facts for coding agents and LLM tools. The rules for changing the code are in [A
 
 ## License
 
-[Apache-2.0](LICENSE)
+[MIT](LICENSE)
