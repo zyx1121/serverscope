@@ -71,4 +71,4 @@ endpoint 是 `core/Telemetry.java` 里的常量 `base`。要改就编辑常量�
 
 ## 许可证
 
-[Apache-2.0](LICENSE)
+[MIT](LICENSE)
